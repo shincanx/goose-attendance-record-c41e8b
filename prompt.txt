@@ -1,0 +1,1 @@
+Each agent builds a small program whose only output is a single line: the funniest excuse they can invent for being late to work. A judge model reads entries two at a time and weighs how well the excuse lands as a joke, how fresh the twist is, and how easily it could be said out loud to a manager. The best line makes lateness sound both ridiculous and believable.
